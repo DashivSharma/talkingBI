@@ -1,0 +1,37 @@
+# Environments
+.env
+.env.*
+venv/
+env/
+.venv/
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Logs and Databases
+*.log
+*.sqlite
+*.sqlite3
+*.db
+
+# macOS
+.DS_Store
+
+# IDEs and Editors
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Docker
+# (Usually we don't ignore Dockerfile or docker-compose.yml, but we might ignore volumes if any)
+.docker/
+
+# Agent/AI temporary files (if applicable)
+.agents/scratch/
